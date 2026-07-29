@@ -36,6 +36,6 @@ project1/
 
 ## Live Demo
 
-Add your deployed project link here:
+View the deployed project here:
 
-`https://your-project-link.vercel.app`
+https://decode-labs-project1.vercel.app
